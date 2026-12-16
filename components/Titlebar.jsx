@@ -20,8 +20,8 @@ const Titlebar = () => {
         <p>Help</p>
       </div>
       <p className={styles.title}>Aaditya Neupane - Portfolio</p>
-      <span className={styles.closeHint}>Try Closing the VScode  🢂  </span>
-      <span className={styles.mobileCloseHint}>Try closing the VScode</span>
+      <span className={styles.closeHint}>To Close  🢂  </span>
+      <span className={styles.mobileCloseHint}>To Close  🢂  </span>
       <div className={styles.windowButtons}>
         <span className={styles.minimize}></span>
         <span className={styles.maximize}></span>
