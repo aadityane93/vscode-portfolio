@@ -8,9 +8,9 @@ const contactItems = [
   },
   {
     social: 'LinkedIn',
-    link: 'linkedin.com/in/aaditya-neupane-944523287',
-    mobileLink: 'aaditya-neupane-944523287',
-    href: 'https://www.linkedin.com/in/aaditya-neupane-944523287/',
+    link: 'linkedin.com/in/aadityane93/',
+    mobileLink: 'aadityane93',
+    href: 'https://www.linkedin.com/in/aadityane93/',
   },
   {
     social: 'GitHub',

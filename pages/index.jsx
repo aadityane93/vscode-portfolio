@@ -15,7 +15,7 @@ export default function HomePage() {
             <h1 className={styles.name}>
               <span>Aaditya</span>{' '}<span>Neupane</span>
             </h1>
-            <h6 className={styles.bio}>Intern | Research Assistant | AI Student</h6>
+            <h6 className={styles.bio}> AI Researcher | Intern | AI Student</h6>
             <div className={styles.cardContainer}>
               <div className={styles.card}>
                 <div className={styles.content}>
