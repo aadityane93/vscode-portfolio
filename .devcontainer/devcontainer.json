@@ -1,0 +1,20 @@
+{
+  "name": "vscode Codex Sandbox",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "hostRequirements": {
+    "gpu": "optional"
+  },
+  "remoteUser": "node",
+  "postCreateCommand": "git config --global core.autocrlf input",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "openai.chatgpt",
+        "google.google-antigravity"
+      ]
+    }
+  }
+}
